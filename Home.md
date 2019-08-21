@@ -9,17 +9,12 @@
     <th>Method</th>
     <th>Response</th>
     <th>Server</th>
-    <th>Web</th>
   </tr>
   <tr>
     <td>http://127.0.0.1:3005/db/not_a_todo_list</td>
     <td>GET</td>
     <td>Failed to load response data</td>
     <td>down</td>
-    <td>
-        Result ok: false
-        net::ERR_CONNECTION_REFUSED
-    </td>
   </tr>
 </table>
 
@@ -32,14 +27,12 @@
     <th>Method</th>
     <th>Response</th>
     <th>Server Status</th>
-    <th>Web</th>
   </tr>
   <tr>
     <td>http://127.0.0.1:3005/db/not_a_todo_list/</td>
     <td>GET</td>
     <td>Not found</td>
     <td>404 Not Found</td>
-    <td>Celda 6</td>
   </tr>
   <tr>
     <td>http://127.0.0.1:3005/db/not_a_todo_list/</td>
