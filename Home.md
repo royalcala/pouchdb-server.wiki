@@ -18,7 +18,6 @@
   </tr>
 </table>
 
-
 <h2>Sin información</h2>
 
 <table>
@@ -84,5 +83,22 @@
 </td>
     <td>201 Created</td>
     <td>{"session_id":"d67b8588-4144-4929-a918-4c41323add9b","_id":"_local/4gHvPtGVZoKzcSFkeBXgRA==","history":[{"last_seq":0,"session_id":"d67b8588-4144-4929-a918-4c41323add9b"}],"replicator":"pouchdb","version":1,"last_seq":0}</td>
+  </tr>
+</table>
+
+<h2>Con información</h2>
+
+<table>
+  <tr>
+    <th>URL</th>
+    <th>Method</th>
+    <th>Response</th>
+    <th>Server</th>
+  </tr>
+  <tr>
+    <td>http://127.0.0.1:3005/db/not_a_todo_list</td>
+    <td>GET</td>
+    <td>Failed to load response data</td>
+    <td>down</td>
   </tr>
 </table>
