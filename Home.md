@@ -42,7 +42,7 @@
   </tr>
   <tr>
     <td>http://127.0.0.1:3005/db/</td>
-    <td>PUT</td>
+    <td>GET</td>
     <td>{"express-pouchdb":"Welcome!","version":"4.1.0","pouchdb-adapters":["leveldb"],"vendor":{"name":"PouchDB authors","version":"4.1.0"},"uuid":"9c1e41fb-fbc8-48b3-829a-417083a03b8d"}</td>
     <td>200 OK</td>
   </tr>
