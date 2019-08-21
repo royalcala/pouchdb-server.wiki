@@ -14,7 +14,10 @@
     <td>http://127.0.0.1:3005/db/not_a_todo_list</td>
     <td>Failed to load response data</td>
     <td>down</td>
-    <td>Result ok: false</td>
+    <td>
+        Result ok: false
+        net::ERR_CONNECTION_REFUSED
+    </td>
   </tr>
 </table>
 
