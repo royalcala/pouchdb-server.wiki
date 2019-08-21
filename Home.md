@@ -149,6 +149,7 @@
     <td>{"offset":0,"total_rows":5,"rows":[{"id":"1","key":"1","value":{"rev":"1-a59232c74d0f40dedfc5095d454874fe"},"doc":{"nombre":"1","complete":false,"_id":"1","_rev":"1-a59232c74d0f40dedfc5095d454874fe"}},{"id":"2","key":"2","value":{"rev":"1-e5983139fd2d9f9660b3bb615072dc8a"},"doc":{"nombre":"2","complete":false,"_id":"2","_rev":"1-e5983139fd2d9f9660b3bb615072dc8a"}},{"id":"3","key":"3","value":{"rev":"1-c0eaacc067202147a9b9d82d67ebf505"},"doc":{"nombre":"3","complete":false,"_id":"3","_rev":"1-c0eaacc067202147a9b9d82d67ebf505"}},{"id":"4","key":"4","value":{"rev":"1-d27e4b771c0372093c3617a322f732cb"},"doc":{"nombre":"4","complete":false,"_id":"4","_rev":"1-d27e4b771c0372093c3617a322f732cb"}},{"id":"5","key":"5","value":{"rev":"1-8ab9ed3b1767935304025b7fa3dd30e0"},"doc":{"nombre":"5","complete":false,"_id":"5","_rev":"1-8ab9ed3b1767935304025b7fa3dd30e0"}}]}
 </td>
     <td>200 OK</td>
+    <td>{"keys":["1","2","3","4","5"]}</td>
   </tr>
   <tr>
     <td>http://127.0.0.1:3005/db/not_a_todo_list/_local/pI3rO_iKMw4k0zcFhBxM2w%3D%3D?</td>
